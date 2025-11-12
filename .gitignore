@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+pip-wheel-metadata/
+*.egg-info/
+*.egg
+
+# OS / Editors
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# Virtualized/Cache
+.mypy_cache/
+.pytest_cache/
+.cache/
+
+# Images/Artifacts (keep your source chest.png)
+# Uncomment if you produce outputs:
+# outputs/
+
